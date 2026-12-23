@@ -1,0 +1,8 @@
+name: "singing_coach"
+title: "唱歌教练"
+version: "0.1.0"
+description: "触发词「教我唱歌」。唱歌教练标准工作流：从跑调到能听：先诊断问题，再给能坚持的练习，不灌鸡汤。"
+trigger: "教我唱歌"
+category: "Audio and music"
+language: "zh-CN"
+include_in_prompt: true
